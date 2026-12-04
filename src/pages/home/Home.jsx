@@ -155,11 +155,12 @@ const Home = () => {
           <h3 className="name">Hello there! I’m Liwia</h3>
           <div className="hero-intro">
             <span>
-              I create interactive data visualization products that provide
-              insights and help people make data driven decisions.{" "}
+              I turn business problems into data and AI solutions people
+              actually use, from spotting the opportunity and building the
+              business case to defining metrics and driving adoption.{" "}
             </span>
-            Currently Senior Business Intelligence Analyst doing research,
-            design and development of finance reporting solutions at EcoVadis.
+            I'm currently at EcoVadis, where I own the data behind an AI
+            customer-support chatbot and global revenue reporting for Finance.
           </div>
         </div>
       </div>
