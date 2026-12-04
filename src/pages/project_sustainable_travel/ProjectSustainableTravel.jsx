@@ -587,6 +587,7 @@ export const ProjectSustainableTravel = () => {
       viz.dispose();
     }
     initViz();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
