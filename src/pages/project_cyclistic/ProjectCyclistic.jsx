@@ -730,7 +730,7 @@ export const ProjectCyclistic = () => {
 
       <img
         src={dashboardCyclisticImg}
-        alt="Sample picture of the dashboard."
+        alt="Sample dashboard preview"
         className="dashboard-img"
       />
 

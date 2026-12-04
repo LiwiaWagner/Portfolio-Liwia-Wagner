@@ -1104,27 +1104,27 @@ export const ProjectSustainableTravel = () => {
       <div className="tableau-dash" ref={ref}></div>
       <img
         src={dashboardSustainableTravelImg1}
-        alt="Sample picture of the dashboard."
+        alt="Sample dashboard preview"
         className="dashboard-img"
       />
       <img
         src={dashboardSustainableTravelImg2}
-        alt="Sample picture of the dashboard."
+        alt="Sample dashboard preview"
         className="dashboard-img"
       />
       <img
         src={dashboardSustainableTravelImg3}
-        alt="Sample picture of the dashboard."
+        alt="Sample dashboard preview"
         className="dashboard-img"
       />
       <img
         src={dashboardSustainableTravelImg4}
-        alt="Sample picture of the dashboard."
+        alt="Sample dashboard preview"
         className="dashboard-img"
       />
       <img
         src={dashboardSustainableTravelImg5}
-        alt="Sample picture of the dashboard."
+        alt="Sample dashboard preview"
         className="dashboard-img"
       />
       <div className="project-container-sub-title-grid">
