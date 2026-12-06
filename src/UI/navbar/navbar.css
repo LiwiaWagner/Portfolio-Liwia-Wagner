@@ -1,6 +1,6 @@
 .nav-main-container {
   place-items: center;
-  height: 5rem;
+  height: 3.5rem;
   position: sticky;
   top: 0;
   left: 0;
@@ -34,7 +34,7 @@
 .logo {
   font-family: "Spline Sans Mono", monospace;
   color: var(--black);
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: 500;
   line-height: 1.5rem;
   letter-spacing: 0rem;
@@ -59,7 +59,7 @@
 .nav-link a {
   text-decoration: none;
   margin-right: -0.3rem;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
 }
 
 .nav-link {
@@ -74,7 +74,7 @@
 
 .under-line {
   position: absolute;
-  bottom: -1.6rem;
+  bottom: -0.85rem;
   height: 2px;
   background: var(--black);
   transition: left 0.3s ease, width 0.3s ease;
@@ -94,7 +94,7 @@
   width: 100%;
   border: 1px solid black;
   position: absolute;
-  bottom: -1.6rem;
+  bottom: -0.85rem;
   left: 0;
 }
 
