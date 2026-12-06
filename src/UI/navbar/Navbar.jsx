@@ -65,7 +65,7 @@ const Navbar = () => {
             </li>
             <li className="nav-link" onMouseEnter={handleHover}>
               <a
-                href={require("../../assets/cv_liwia_wagner.pdf")}
+                href={require("../../assets/CV_Liwia_Wagner.pdf")}
                 target="_blank"
                 rel="noopener noreferrer"
               >
