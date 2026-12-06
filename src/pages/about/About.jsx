@@ -16,42 +16,47 @@ const About = () => {
         </h1>
 
         <p className="article-main-p-1">
-          I am a data visualization designer and developer with a strong
-          technical background. Born and raised in the small town of Żyrardów in
-          central Poland, I now live and work in Warsaw.
+          I connect business priorities with data and AI. Over 13+ years in
+          international companies (Mettler Toledo, Credit Suisse, Bain & Company
+          and EcoVadis), I've worked on both sides: in commercial roles,
+          managing a product portfolio and building business cases, and in data
+          roles, owning and rolling out data products used across regions.
         </p>
 
         <p className="article-main-p-2">
-          From a young age, I dreamed of studying and living abroad. At 25, I
-          left everything I knew and moved to Denmark to attend business school.
-          Along the way, I lived in the United States and South Africa before
-          ultimately returning to Poland, because there's no place like home.
+          At EcoVadis I own the data behind an AI customer-support assistant and
+          the global revenue reporting for Finance. I also shaped and built an
+          AI agent proof of concept for the Debt Collection team at an internal
+          AI hackathon. The part I enjoy most is before and after the build:
+          finding the problem worth solving, agreeing it with the people who own
+          it, and making sure the solution actually gets used.
         </p>
       </article>
 
       <article className="article-main-bottom">
         <p>
-          I discovered my passion for data visualization during my first job,
-          where I prepared reports and presentations for business reviews. I
-          vividly remember the satisfaction of transforming complex, cluttered
-          data into clear, meaningful visualizations. It was then that I
-          realized my love for making data make sense.
+          It started in my first job, preparing reports for business reviews,
+          where I saw how much better decisions get when the data makes sense.
+          Born and raised in Żyrardów, I moved to Denmark at 25 to study
+          business, lived in the United States and South Africa, and came back
+          to Warsaw, because there's no place like home.
         </p>
       </article>
       <div className="img-container"></div>
       <article className="article-skills">
         <h6 className="article-sub-title">SKILLS</h6>
         <p>
-          Data Modelling + Data Processing + Data Analysis + Data Visualization
-          Design + Dashboard Design + Product Design + UX/UI Design + Data
-          Experience (DX) Research
+          AI Use-Case Discovery & Prioritisation + Business Cases + Data & AI
+          Product Ownership + Senior Stakeholder Management + Data Governance &
+          Metric Definitions + AI Adoption & Enablement + User & Data Experience
+          (DX) Research + Data Modelling + Dashboard Design
         </p>
       </article>
       <article className="article-tools">
         <h6 className="article-sub-title">TOOLS & LANGUAGES</h6>
         <p>
-          SQL + TypeScript + JavaScript + HTML/CSS + Next.js + React.js + d3.js
-          + Tableau + Figma + Mapbox + Tailwind + Tremor
+          SQL + Databricks + Alteryx + JavaScript + HTML/CSS + Next.js +
+          React.js + d3.js + Tableau + Figma + Claude Code + Jira
         </p>
       </article>
       <article className="article-social">
@@ -84,13 +89,6 @@ const About = () => {
             rel="noopener noreferrer"
           >
             LinkedIn
-          </a>
-          <a
-            href="https://x.com/liwia_wagner"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            X Platform
           </a>
         </p>
       </article>
