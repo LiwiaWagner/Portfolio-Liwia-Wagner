@@ -20,7 +20,7 @@
 .hero-intro span {
   font-weight: 400;
   line-height: 1.05;
-  letter-spacing: -0.025em;
+  letter-spacing: 0em;
 }
 
 /* ---Top projects */
@@ -124,7 +124,7 @@
   .hero-intro span {
     font-weight: 600;
     line-height: 1.05;
-    letter-spacing: -0.025em;
+    letter-spacing: 0em;
   }
 
   /* ---Top projects */
@@ -229,7 +229,7 @@
   .hero-intro span {
     font-weight: 600;
     line-height: 1.05;
-    letter-spacing: -0.025em;
+    letter-spacing: 0em;
   }
 
   /* ---Top projects */
