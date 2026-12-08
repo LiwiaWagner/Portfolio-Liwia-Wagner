@@ -20,7 +20,7 @@ export function MultiSelect(props) {
           backgroundColor: "rgba(128, 128, 128, 0.1)",
           borderColor: state.isFocused ? "#999999" : "rgba(153, 153, 153, 0.2)",
           color: "black",
-          fontFamily: "Inter, sans-serif",
+          fontFamily: "Host Grotesk, sans-serif",
           fontSize: "0.9rem",
           boxShadow: state.isFocused ? "0 0 0 1px #999999" : "none",
           "&:hover": {

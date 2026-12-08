@@ -2,7 +2,7 @@
 .custom-select__control {
   background-color: rgba(128, 128, 128, 0.1) !important;
   border-color: rgba(153, 153, 153, 0.2) !important;
-  font-family: "Inter", sans-serif !important;
+  font-family: "Host Grotesk", sans-serif !important;
   font-size: 0.9rem !important;
   color: var(--black) !important;
 }
@@ -22,7 +22,7 @@
   backdrop-filter: blur(15px) !important;
   border-color: rgba(153, 153, 153, 0.2) !important;
   border-radius: 0.6rem;
-  font-family: "Inter", sans-serif !important;
+  font-family: "Host Grotesk", sans-serif !important;
   font-size: 0.9rem !important;
   font-weight: 500 !important;
   padding: 0.1rem 0.3rem;
@@ -37,7 +37,7 @@
 /* Placeholder */
 .custom-select__placeholder {
   color: #484848 !important;
-  font-family: "Inter", sans-serif !important;
+  font-family: "Host Grotesk", sans-serif !important;
   font-size: 0.9rem !important;
 }
 

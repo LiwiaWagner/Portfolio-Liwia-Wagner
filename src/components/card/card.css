@@ -33,7 +33,7 @@
   font-weight: 700;
   letter-spacing: -0.01em;
   line-height: 1.15;
-  color: #333;
+  color: #1a1a1a;
   padding: 0 0 0.75rem 0;
 }
 
@@ -193,7 +193,7 @@
   }
 
   .card-tools {
-    font-family: "Inter", sans-serif;
+    font-family: "Host Grotesk", sans-serif;
     font-size: 0.8rem;
     font-weight: 400;
     line-height: 1.3rem;
