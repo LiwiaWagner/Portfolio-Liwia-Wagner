@@ -139,7 +139,7 @@ body {
   max-width: 1920px;
   margin-inline: auto;
   background-color: var(--background-color);
-  font-family: "Host Grotesk", sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 *,

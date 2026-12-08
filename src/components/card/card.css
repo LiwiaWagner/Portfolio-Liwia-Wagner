@@ -29,11 +29,12 @@
 /* ---Card text */
 .card-title {
   font-family: "Source Serif 4", Georgia, serif;
-  font-size: 2.2rem;
-  font-weight: 500;
-  letter-spacing: 0.07rem;
-  line-height: 2.5rem;
-  padding: 0 0 1rem 0;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  color: #333;
+  padding: 0 0 0.75rem 0;
 }
 
 .card-description {
@@ -192,7 +193,7 @@
   }
 
   .card-tools {
-    font-family: "Host Grotesk", sans-serif;
+    font-family: "Inter", sans-serif;
     font-size: 0.8rem;
     font-weight: 400;
     line-height: 1.3rem;
