@@ -32,7 +32,7 @@
 }
 
 .logo {
-  font-family: "Source Serif 4", Georgia, serif;
+  font-family: "Spline Sans Mono", monospace;
   color: var(--black);
   font-size: 0.9rem;
   font-weight: 500;

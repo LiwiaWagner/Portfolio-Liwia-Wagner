@@ -13,7 +13,7 @@
 /* ---Project content */
 .project-content-main-title {
   grid-column: 1 / 10;
-  font-family: "Source Serif 4", Georgia, serif;
+  font-family: "Spline Sans Mono", monospace;
   padding: 3rem 0 0 0;
 }
 
