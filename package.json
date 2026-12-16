@@ -15,6 +15,7 @@
     "react-scripts": "5.0.1",
     "react-select": "^5.8.1",
     "react-syntax-highlighter": "^15.6.1",
+    "recharts": "^2.15.4",
     "swiper": "^11.1.14",
     "web-vitals": "^2.1.4"
   },

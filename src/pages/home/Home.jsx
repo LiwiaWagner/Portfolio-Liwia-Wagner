@@ -28,6 +28,11 @@ const optionsExpertise = [
   EXPERTISE.PRODUCTDESIGN,
   EXPERTISE.UXUIDESIGN,
   EXPERTISE.DXRESEARCH,
+  EXPERTISE.AIDISCOVERY,
+  EXPERTISE.PRIORITISATION,
+  EXPERTISE.BUSINESSCASE,
+  EXPERTISE.AIGOVERNANCE,
+  EXPERTISE.KPIADOPTION,
 ];
 
 const optionsLanguages = [
@@ -38,6 +43,7 @@ const optionsLanguages = [
   LANGUAGES.NEXT,
   LANGUAGES.REACT,
   LANGUAGES.D3,
+  LANGUAGES.PYTHON,
 ];
 
 const optionsTools = [
@@ -46,6 +52,7 @@ const optionsTools = [
   TOOLS.MAPBOX,
   TOOLS.TAILWIND,
   TOOLS.TREMOR,
+  TOOLS.RECHARTS,
 ];
 
 const getConfig = (trigger, startColor, endColor) => {
@@ -73,12 +80,12 @@ let prevColor = null;
 const Home = () => {
   useScrollToHash();
 
-  const [startColor, setStartColor] = useState("#E7DDE3"); // Initial background color
+  const [startColor, setStartColor] = useState("#EAEEE8"); // Initial background color
   const [expertise, setExpertise] = useState([]);
   const [languages, setLanguages] = useState([]);
   const [tools, setTools] = useState([]);
 
-  const topCards = [getCardById(2), getCardById(1), getCardById(5)];
+  const topCards = [getCardById(2), getCardById(6), getCardById(5)];
   const orderedCards = [...cards]
     .sort((a, b) => a.order - b.order)
     .filter((card) => {

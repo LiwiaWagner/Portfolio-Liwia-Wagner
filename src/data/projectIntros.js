@@ -116,4 +116,32 @@ export const projectIntros = [
     },
     deliveryDate: { title: "DELIVERY DATE", content: "August 2023" },
   },
+  {
+    id: 6,
+    title: "AI Acceleration Plan for a Global Finance Department",
+    introType: [
+      {
+        title: "THE CONTEXT",
+        paragraph: `The global Finance leadership team of a mid-sized international company has committed to using AI. Requests arrive from every team: chatbots, copilots, agents, automation, and vendors pitching new tools every week. There is budget for only a handful of initiatives a year and one team to deliver them.`,
+      },
+      {
+        title: "THE PROBLEM",
+        paragraph: `The company had no way to decide which AI initiatives to accelerate. Requests were compared by enthusiasm rather than by value, feasibility, data readiness or risk. Nobody separated what really needs AI from what simple automation could solve. There was no agreed way to measure whether a launched AI tool is used and delivers value, and no owner or routine to manage the portfolio, so pilots started, stalled and were never formally stopped or scaled.`,
+      },
+      {
+        title: "THE GOAL",
+        paragraph: `Set up a simple way to manage AI in Finance as a portfolio: one intake and assessment for every idea, a prioritisation method the leadership team agrees with, a twelve-month roadmap that fits the delivery capacity, and governance that decides what moves forward, defines how adoption and value are measured, and stops what does not work.`,
+      },
+    ],
+    areasOfExpertise: {
+      title: "AREAS OF EXPERTISE",
+      content:
+        "AI Opportunity Discovery + Portfolio Prioritisation + Business Case + AI Governance + KPI & Adoption Design + Data Viz Design",
+    },
+    tools: {
+      title: "TOOLS & PROGRAMMING LANGUAGES",
+      content: "React.js + Recharts + Python",
+    },
+    deliveryDate: { title: "DELIVERY DATE", content: "December 2026" },
+  },
 ];

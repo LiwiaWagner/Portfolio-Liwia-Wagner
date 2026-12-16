@@ -8,6 +8,7 @@ import { ProjectNetworkEdge } from "./pages/project_network_edge/ProjectNetworkE
 import { ProjectSustainableTravel } from "./pages/project_sustainable_travel/ProjectSustainableTravel.jsx";
 import { ProjectIris } from "./pages/project_iris/ProjectIris.jsx";
 import { ProjectCyclistic } from "./pages/project_cyclistic/ProjectCyclistic.jsx";
+import { ProjectAiFinance } from "./pages/project_ai_finance/ProjectAiFinance.jsx";
 
 const ScrollToTopRouter = () => {
   const location = useLocation();
@@ -37,6 +38,7 @@ const App = () => {
           path="/capstone-project-google-bi-certification"
           element={<ProjectCyclistic />}
         />
+        <Route path="/project-ai-finance" element={<ProjectAiFinance />} />
       </Routes>
       <Footer />
     </BrowserRouter>

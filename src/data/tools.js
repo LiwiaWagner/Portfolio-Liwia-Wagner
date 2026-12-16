@@ -4,4 +4,5 @@ export const TOOLS = {
   MAPBOX: { value: "mapbox", label: "Mapbox" },
   TAILWIND: { value: "tailwind", label: "Tailwind" },
   TREMOR: { value: "tremor", label: "Tremor" },
+  RECHARTS: { value: "recharts", label: "Recharts" },
 };

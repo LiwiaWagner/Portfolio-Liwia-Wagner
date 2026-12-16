@@ -8,6 +8,7 @@ import desktopImgCard4 from "../assets/d_card_picture_p4.png";
 import mobileImgCard4 from "../assets/m_card_picture_p4.png";
 import desktopImgCard5 from "../assets/d_card_picture_p5.png";
 import mobileImgCard5 from "../assets/m_card_picture_p5.png";
+import imgCard6 from "../assets/d_card_finco_acc.png";
 import { TOOLS } from "./tools";
 import { EXPERTISE } from "./expertise";
 import { LANGUAGES } from "./languages";
@@ -20,7 +21,7 @@ export const cards = [
       id: "#one",
       toColor: "#E7DDE3",
     },
-    order: 5,
+    order: 6,
     title:
       "Enhancing Efficiency: Business Application for Supply Chain Optimization",
     description: `I used Figma to design a digital solution that addressed a client’s data experience challenges, focusing on optimizing their supply chain network. Over an eight-week period, I conducted extensive Data Experience (DX) research, which informed the design and prototyping of a business application aimed at streamlining and enhancing the efficiency of their operations.`,
@@ -66,7 +67,7 @@ export const cards = [
       id: "#two",
       toColor: "#E0DEED",
     },
-    order: 2,
+    order: 3,
     title:
       "Sustainable Business Travel: A Data-Driven Carbon Emission Analysis",
     description: `I developed a database and data model to monitor and analyze carbon emissions from corporate air travel. Using SQL, I prepared, cleaned, and organized the data for analysis. I then designed and developed an interactive Tableau dashboard, empowering companies to visualize emissions data, pinpoint major contributors, and uncover actionable insights.`,
@@ -115,7 +116,7 @@ export const cards = [
       id: "#three",
       toColor: "#EFEEF8",
     },
-    order: 4,
+    order: 5,
     title:
       "Visualizing Iris Species: A Comparative Analysis of Multiple Measures",
     description: `In this private project, I focused on visualizing the Iris Species dataset by utilizing scatterplot matrix and parallel coordinates charts to analyze key metrics. Although these visualizations are not typically used in business reporting, they are widely applied in statistical analysis for their ability to reveal complex patterns and relationships within the data.`,
@@ -165,7 +166,7 @@ export const cards = [
       id: "#four",
       toColor: "#E9EEF0",
     },
-    order: 3,
+    order: 4,
     title: `Cyclistic Case Study: A Capstone Project for Google BI Certification`,
     description: `
     The capstone project, focused on preparing Cyclistic’s customer analysis, serves as the final assignment for the Google Business Intelligence Professional Certification, demonstrating the application of advanced BI skills in a real-world business context. This project not only reinforces technical expertise but also highlights the ability to derive actionable insights from data to support business decisions.`,
@@ -212,7 +213,7 @@ export const cards = [
       id: "#five",
       toColor: "#f3f4f6",
     },
-    order: 1,
+    order: 2,
     title:
       "NIKE Corporate Finance: A Data Application to Track Financial Performance",
     description: `Developed a full-stack data application to visualize and analyze Nike Inc.'s yearly financial performance. Built with Next.js for an interactive and responsive front-end, and PostgreSQL for a robust and scalable back-end. The application delivers a streamlined overview of key financial metrics, empowering users to explore trends and insights with ease.`,
@@ -256,6 +257,56 @@ export const cards = [
         src: mobileImgCard5,
         positionBottom: "-0.8rem",
         positionRight: "-1.5rem",
+      },
+    },
+  },
+  {
+    id: 6,
+    htmlId: "six",
+    gsap: {
+      id: "#six",
+      toColor: "#EAEEE8",
+    },
+    order: 1,
+    title: "AI Acceleration Plan for a Global Finance Department",
+    description: `I designed a way for a global Finance department to decide which AI initiatives to accelerate. I turned ten AI requests into comparable use cases, chose the right type of solution for each, and ranked them by value, feasibility, data readiness and risk. The result is a twelve-month roadmap, a detailed execution plan for the top use case, and governance that measures adoption and decides what to scale or stop.`,
+    tools:
+      "React.js + Recharts + Python + AI Opportunity Discovery + Portfolio Prioritisation + Business Case + AI Governance + KPI & Adoption Design + Data Viz Design",
+    toolsValues: [TOOLS.RECHARTS.value],
+    toolsLabels: [TOOLS.RECHARTS.label],
+    languagesValues: [LANGUAGES.REACT.value, LANGUAGES.PYTHON.value],
+    languagesLabels: [LANGUAGES.REACT.label, LANGUAGES.PYTHON.label],
+    expertiseValues: [
+      EXPERTISE.AIDISCOVERY.value,
+      EXPERTISE.PRIORITISATION.value,
+      EXPERTISE.BUSINESSCASE.value,
+      EXPERTISE.AIGOVERNANCE.value,
+      EXPERTISE.KPIADOPTION.value,
+      EXPERTISE.DATAVIZDESIGN.value,
+    ],
+    expertiseLabels: [
+      EXPERTISE.AIDISCOVERY.label,
+      EXPERTISE.PRIORITISATION.label,
+      EXPERTISE.BUSINESSCASE.label,
+      EXPERTISE.AIGOVERNANCE.label,
+      EXPERTISE.KPIADOPTION.label,
+      EXPERTISE.DATAVIZDESIGN.label,
+    ],
+    backgroundColor: "var(--bc-project-id6)",
+    btn: {
+      text: "GO TO PROJECT",
+      color: "var(--btn-project-id6)",
+      aLink: "/project-ai-finance",
+    },
+    images: {
+      desktop: {
+        src: imgCard6,
+        positionBottom: "-1.4rem",
+      },
+      mobile: {
+        src: imgCard6,
+        positionBottom: "-1rem",
+        positionRight: "-1rem",
       },
     },
   },

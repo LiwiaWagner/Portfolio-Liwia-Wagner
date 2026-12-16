@@ -6,4 +6,5 @@ export const LANGUAGES = {
   D3: { value: "d3", label: "d3.js" },
   REACT: { value: "react", label: "React.js" },
   NEXT: { value: "next", label: "Next.js" },
+  PYTHON: { value: "python", label: "Python" },
 };
