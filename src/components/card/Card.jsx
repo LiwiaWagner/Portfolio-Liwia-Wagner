@@ -77,7 +77,13 @@ function Card(props) {
             style={{
               backgroundColor: card.btn.color,
               backgroundImage: `url(${card.images.mobile.src})`,
-              backgroundPosition: `bottom ${card.images.mobile.positionBottom} right ${card.images.mobile.positionRight}`,
+              // Optional zoom, e.g. "115%", so the picture is cut on the right and bottom
+              backgroundSize: card.images.mobile.size,
+              // Cards with positionLeft/positionTop keep a margin of the dark
+              // background on the left and top; the picture is cut on the right and bottom.
+              backgroundPosition: card.images.mobile.positionLeft
+                ? `left ${card.images.mobile.positionLeft} top ${card.images.mobile.positionTop}`
+                : `bottom ${card.images.mobile.positionBottom} right ${card.images.mobile.positionRight}`,
             }}
           />
         </div>

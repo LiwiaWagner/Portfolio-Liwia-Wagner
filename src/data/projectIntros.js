@@ -118,9 +118,9 @@ export const projectIntros = [
   },
   {
     id: 6,
-    title: "AI Acceleration Plan for a Global Finance Department",
+    title: "AI Acceleration Plan for Global Finance: From Use Cases to Adoption",
     disclaimer:
-      "Personal project: how I would set up and run an AI portfolio for a Finance department, end to end. The company, figures and results are illustrative.",
+      "Personal project: how I would set up and run an AI portfolio for a global Finance function, end to end. The company, figures and results are illustrative.",
     introType: [
       {
         title: "THE CONTEXT",

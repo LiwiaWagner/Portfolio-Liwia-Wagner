@@ -213,7 +213,7 @@
   }
 
   .logo {
-    font-size: 1rem;
+    font-size: 0.875rem;
   }
 
   .nav-container {
@@ -223,9 +223,9 @@
   .nav-toggle-btn {
     display: inline-block;
     background-color: transparent;
-    font-size: 1.6rem;
-    height: 1.6rem;
-    width: 1.6rem;
+    font-size: 1.4rem;
+    height: 1.4rem;
+    width: 1.4rem;
   }
 
   .nav-toggle-btn svg {
