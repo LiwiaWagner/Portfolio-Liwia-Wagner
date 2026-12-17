@@ -21,6 +21,10 @@
   height: 2rem;
 }
 
+.project-ai-finance-intro .intro-disclaimer {
+  border-left-color: var(--font-color-project-id6);
+}
+
 /* ---Blocks (charts, tiles, tables) use the same width as the text */
 .aif-block {
   grid-column: 4 / 10;

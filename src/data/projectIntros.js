@@ -119,6 +119,8 @@ export const projectIntros = [
   {
     id: 6,
     title: "AI Acceleration Plan for a Global Finance Department",
+    disclaimer:
+      "Personal project: how I would set up and run an AI portfolio for a Finance department, end to end. The company, figures and results are illustrative.",
     introType: [
       {
         title: "THE CONTEXT",
@@ -147,14 +149,16 @@ export const projectIntros = [
   {
     id: 7,
     title: "Debt Collection Agent: AI Prioritisation of Unpaid Invoices",
+    disclaimer:
+      "Personal project: how I would design and roll out this agent end to end, from defining risk to measuring adoption. The company, figures and results are illustrative.",
     introType: [
       {
         title: "THE CONTEXT",
-        paragraph: `The Debt Collection team of an international company works through more than a thousand overdue invoices every month. All of them sat on one Excel list in no particular order. For every invoice, a collector switched between three systems (Salesforce, NetSuite and HighRadius), collected and read all the information, and then wrote the message to the client. On average this took 20 minutes per invoice.`,
+        paragraph: `The Debt Collection team of an international company works through more than a thousand overdue invoices every month. All of them sit on one Excel list in no particular order. For every invoice, a collector switches between three systems (Salesforce, NetSuite and HighRadius), collects and reads all the information, and then writes the message to the client. On average this takes 20 minutes per invoice.`,
       },
       {
         title: "THE PROBLEM",
-        paragraph: `Most of the collectors' time went into collecting information instead of talking to clients. Large invoices from clients who were unlikely to pay waited in the same queue as small invoices from clients who always pay a few days late. There was no agreed definition of what makes an invoice risky, so every collector judged it differently. Time went into the wrong invoices, days sales outstanding (DSO) stayed high, and invoices that could have been recovered were written off.`,
+        paragraph: `Most of the collectors' time goes into collecting information instead of talking to clients. Large invoices from clients who are unlikely to pay wait in the same queue as small invoices from clients who always pay a few days late. There is no agreed definition of what makes an invoice risky, so every collector judges it differently. Time goes into the wrong invoices, days sales outstanding (DSO) stays high, and invoices that could have been recovered are written off.`,
       },
       {
         title: "THE GOAL",

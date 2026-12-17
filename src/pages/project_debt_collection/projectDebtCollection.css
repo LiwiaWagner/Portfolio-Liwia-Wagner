@@ -21,6 +21,10 @@
   height: 2rem;
 }
 
+.project-debt-collection-intro .intro-disclaimer {
+  border-left-color: var(--font-color-project-id7);
+}
+
 /* ---Blocks (charts, tiles, tables) use the same width as the text */
 .dca-block {
   grid-column: 4 / 10;

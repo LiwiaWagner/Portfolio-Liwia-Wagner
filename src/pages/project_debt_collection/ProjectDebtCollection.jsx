@@ -150,11 +150,11 @@ export const ProjectDebtCollection = () => {
       {/* ---01 DISCOVERY */}
       <SubTitle number="01">DISCOVERY</SubTitle>
       <p className="project-content-description">
-        I started by sitting with the collectors and timing how they worked.
-        Every overdue invoice was on one Excel list, sorted by invoice date and
-        nothing else. For each row, a collector switched between three systems
-        to collect what they needed, read it all, decided what to do and then
-        wrote the message to the client. On average this took{" "}
+        I would start by sitting with the collectors and timing how they work.
+        Every overdue invoice is on one Excel list, sorted by invoice date and
+        nothing else. For each row, a collector switches between three systems
+        to collect what they need, reads it all, decides what to do and then
+        writes the message to the client. On average this takes{" "}
         <b>20 minutes per invoice</b>, most of it spent collecting information
         rather than talking to the client.
       </p>
@@ -183,28 +183,28 @@ export const ProjectDebtCollection = () => {
         </table>
       </div>
       <p className="project-content-description">
-        This gave the project two goals. The first was time: let the agent
+        This gives the project two goals. The first is time: let the agent
         collect the information from all three systems and prepare the
-        message, so the collector only reviews it. The second was order: work
+        message, so the collector only reviews it. The second is order: work
         on the invoices that matter most first.
       </p>
       <p className="project-content-description">
-        The list treated a large invoice from a client who had stopped replying
+        The list treats a large invoice from a client who has stopped replying
         the same way as a small invoice from a client who always pays a week
-        late. The real question was not “which invoice is next on the list”,
+        late. The real question is not “which invoice is next on the list”,
         but “which invoice puts the most money at risk if we do not act today”.
       </p>
       <p className="project-content-description">
-        To answer it, I ran workshops with the VP of Accounting and the
-        senior collectors to agree what makes an invoice risky. We looked back
-        at invoices that had been paid very late or written off and listed the
-        warning signs the experienced collectors recognised first.
+        To answer it, I would run workshops with the VP of Accounting and the
+        senior collectors to agree what makes an invoice risky: look back at
+        invoices that were paid very late or written off, and list the warning
+        signs the experienced collectors recognise first.
       </p>
 
       {/* ---02 RISK SCORING */}
       <SubTitle number="02">RISK SCORING</SubTitle>
       <p className="project-content-description">
-        Five signals came out of the workshops. Each one is turned into a value
+        Five signals come out of the workshops. Each one is turned into a value
         between 0 and 1, weighted as agreed with the VP of Accounting, and added
         up into a risk of non-payment score from 0 to 100.
       </p>
@@ -222,8 +222,8 @@ export const ProjectDebtCollection = () => {
         Payment history shows what a client did in the past. The emails show
         what is happening now. A language model reads the latest messages
         between the client and the company in the CRM and puts them into one
-        of five groups. Collectors checked a sample of the results before the
-        tone was used in the score.
+        of five groups. Collectors check a sample of the results before the
+        tone is used in the score.
       </p>
       <div className="dca-block">
         <table className="dca-table">
@@ -338,7 +338,7 @@ export const ProjectDebtCollection = () => {
       {/* ---04 MEASURING SUCCESS */}
       <SubTitle number="04">MEASURING SUCCESS</SubTitle>
       <p className="project-content-description">
-        Success was agreed with the VP of Accounting before the build. The
+        Success is agreed with the VP of Accounting before the build. The
         first result is <b>time</b>: from 20 minutes to about 5 minutes per
         invoice, because the agent collects the information and drafts the
         message. The other two are business results: <b>lower DSO</b>, so cash
@@ -393,7 +393,7 @@ export const ProjectDebtCollection = () => {
       <ul className="project-content-description dca-list">
         <li>
           <b>Built with the collectors</b>: the warning signs, the actions and
-          the wording of the drafts came from the people who use the tool.
+          the wording of the drafts come from the people who use the tool.
         </li>
         <li>
           <b>Fits the existing day</b>: one worklist each morning instead of a
@@ -419,8 +419,8 @@ export const ProjectDebtCollection = () => {
         by DSO and written-off invoices.
       </p>
       <p className="project-content-description dca-small dca-muted">
-        Client names, invoices and figures are anonymised and illustrative. They
-        are not real company data.
+        Personal project. The company, client names, invoices and figures are
+        illustrative and are not real company data.
       </p>
     </div>
   );

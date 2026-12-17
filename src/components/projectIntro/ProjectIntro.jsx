@@ -5,6 +5,10 @@ function ProjectIntro(props) {
     <div className="project-intro">
       <h1 className="main-title">{projectIntro.title}</h1>
 
+      {Boolean(projectIntro.disclaimer) && (
+        <p className="intro-disclaimer">{projectIntro.disclaimer}</p>
+      )}
+
       <div className="intro-left-container-type1">
         <div className="intro-section">
           {projectIntro.introType.map((intro, index) => {
