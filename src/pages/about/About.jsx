@@ -55,8 +55,9 @@ const About = () => {
       <article className="article-tools">
         <h6 className="article-sub-title">TOOLS & LANGUAGES</h6>
         <p>
-          SQL + Databricks + Alteryx + JavaScript + HTML/CSS + Next.js +
-          React.js + d3.js + Tableau + Figma + Claude Code + Jira
+          SQL + Python + Databricks + Alteryx + JavaScript + HTML/CSS +
+          Next.js + React.js + d3.js + Recharts + Tableau + Figma + Claude
+          Code + Jira
         </p>
       </article>
       <article className="article-social">

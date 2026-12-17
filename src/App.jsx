@@ -9,6 +9,7 @@ import { ProjectSustainableTravel } from "./pages/project_sustainable_travel/Pro
 import { ProjectIris } from "./pages/project_iris/ProjectIris.jsx";
 import { ProjectCyclistic } from "./pages/project_cyclistic/ProjectCyclistic.jsx";
 import { ProjectAiFinance } from "./pages/project_ai_finance/ProjectAiFinance.jsx";
+import { ProjectDebtCollection } from "./pages/project_debt_collection/ProjectDebtCollection.jsx";
 
 const ScrollToTopRouter = () => {
   const location = useLocation();
@@ -39,6 +40,7 @@ const App = () => {
           element={<ProjectCyclistic />}
         />
         <Route path="/project-ai-finance" element={<ProjectAiFinance />} />
+        <Route path="/project-debt-collection-agent" element={<ProjectDebtCollection />} />
       </Routes>
       <Footer />
     </BrowserRouter>

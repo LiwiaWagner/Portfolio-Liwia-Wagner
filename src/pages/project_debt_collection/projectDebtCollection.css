@@ -1,0 +1,388 @@
+/* ---Page colours (same pattern as the other project pages) */
+.project-debt-collection-intro .main-title,
+.project-debt-collection-intro .intro-sub-title,
+.project-debt-collection-intro .project-content-main-title,
+.project-debt-collection-intro .project-content-number,
+.project-debt-collection-intro .project-content-sub-title,
+.project-debt-collection-intro .project-content-sub-sub-title {
+  color: var(--font-color-project-id7);
+}
+
+.project-debt-collection-intro .project-container-sub-title {
+  border-bottom: 1.5px solid var(--font-underline-color-project-id7);
+}
+
+.project-debt-collection-intro .project-content-sub-sub-title {
+  padding: 1rem 0 0.8rem 0;
+}
+
+.project-debt-collection-intro .content-separator {
+  grid-column: 4 / 10;
+  height: 2rem;
+}
+
+/* ---Blocks (charts, tiles, tables) use the same width as the text */
+.dca-block {
+  grid-column: 4 / 10;
+  padding: 0 0 2.5rem 0;
+}
+
+.dca-small {
+  font-size: 0.9rem;
+  line-height: 1.4rem;
+  padding: 0.3rem 0 0 0;
+}
+
+.dca-xsmall {
+  font-size: 0.8rem;
+  line-height: 1.2rem;
+  padding: 0.3rem 0 0 0;
+}
+
+.dca-muted {
+  color: #5b5b5b;
+}
+
+.dca-strong {
+  font-weight: 600;
+}
+
+.dca-dot {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  margin: 0 0.5rem 0 0;
+}
+
+/* ---Tile grids */
+.dca-grid-2,
+.dca-grid-3,
+.dca-grid-4,
+.dca-grid-5 {
+  display: grid;
+  gap: 1.5rem 1.2rem;
+}
+
+.dca-grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.dca-grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.dca-grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.dca-tile {
+  border-top: 1.5px solid var(--font-underline-color-project-id7);
+  padding: 0.8rem 0 0 0;
+}
+
+.dca-tile-name {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  color: var(--font-color-project-id7);
+}
+
+.dca-tile-number {
+  font-family: "Spline Sans Mono", monospace;
+  font-size: 1.6rem;
+  font-weight: 300;
+  line-height: 2rem;
+  color: var(--font-color-project-id7);
+}
+
+.dca-grid-5 {
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+}
+
+.dca-grid-4 .dca-tile-name,
+.dca-grid-5 .dca-tile-name {
+  font-size: 0.95rem;
+}
+
+/* ---Charts */
+.dca-chart {
+  font-family: "Manrope", sans-serif;
+}
+
+/* Charts sit further from the text above: the grid gap (1rem) plus 1rem */
+.dca-block.dca-chart {
+  padding-top: 1rem;
+}
+
+/* One size for every chart title on the page */
+.dca-chart-title {
+  font-size: 1.375rem; /* 22px */
+  letter-spacing: 0.08rem;
+  color: var(--font-color-project-id7);
+  padding: 0 0 0.8rem 0;
+}
+
+.dca-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  font-size: 0.8rem;
+  padding: 0 0 0.8rem 0;
+}
+
+.dca-legend span {
+  display: inline-flex;
+  align-items: center;
+}
+
+.dca-tooltip {
+  background: #ffffff;
+  border: 1px solid var(--font-underline-color-project-id7);
+  border-radius: 0.4rem;
+  padding: 0.6rem 0.8rem;
+  max-width: 18rem;
+}
+
+.dca-tooltip p {
+  font-size: 0.8rem;
+  line-height: 1.25rem;
+  padding: 0;
+}
+
+.dca-tooltip-title {
+  font-weight: 600;
+}
+
+/* ---Tables */
+.dca-table-wrap {
+  overflow-x: auto;
+}
+
+.dca-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.35rem;
+}
+
+.dca-table-wrap .dca-table {
+  font-size: 0.78rem;
+  line-height: 1.15rem;
+}
+
+.dca-table th {
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.7rem;
+  letter-spacing: 0.05rem;
+  text-transform: uppercase;
+  color: var(--font-color-project-id7);
+  border-bottom: 1.5px solid var(--font-underline-color-project-id7);
+  padding: 0.5rem 0.5rem 0.5rem 0;
+  white-space: nowrap;
+}
+
+.dca-table td {
+  border-bottom: 1px solid rgba(90, 69, 50, 0.15);
+  padding: 0.5rem 0.5rem 0.5rem 0;
+  vertical-align: top;
+}
+
+.dca-table-plain td:first-child {
+  width: 40%;
+}
+
+.dca-num {
+  text-align: right;
+}
+
+/* ---Lists */
+.dca-list li {
+  margin: 0 0 0.8rem 1.2rem;
+}
+
+/* ---Execution phases */
+.dca-phase {
+  border-left: 3px solid var(--font-color-project-id7);
+  padding: 0 0 0 1rem;
+  margin: 0 0 1.8rem 0;
+}
+
+.dca-phase-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.dca-phase-name {
+  font-weight: 600;
+  color: var(--font-color-project-id7);
+}
+
+ul.dca-steps {
+  padding: 0.4rem 0 0.2rem 0;
+}
+
+ul.dca-steps li {
+  font-size: 0.95rem;
+  line-height: 1.5rem;
+  margin: 0 0 0 1.2rem;
+  padding: 0 0 0.3rem 0;
+}
+
+.dca-gate-tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  line-height: 1.2rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--font-color-project-id7);
+  border-radius: 0.3rem;
+  padding: 0.2rem 0.6rem;
+  margin: 0.5rem 0 0 0;
+}
+
+/* ---Tablet */
+@media screen and (max-width: 900px) {
+  .dca-block,
+  .project-debt-collection-intro .content-separator {
+    grid-column: 3 / 7;
+  }
+
+  .dca-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dca-grid-3,
+  .dca-grid-5 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---Phone */
+@media screen and (max-width: 430px) {
+  .dca-block,
+  .project-debt-collection-intro .content-separator {
+    grid-column: 1 / 6;
+  }
+
+  .dca-grid-2,
+  .dca-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .dca-grid-4,
+  .dca-grid-5 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---Quadrant: axis titles outside the plot, centred on it */
+.dca-quadrant {
+  display: flex;
+  align-items: flex-start;
+}
+
+.dca-quadrant-plot {
+  flex: 1;
+  min-width: 0;
+}
+
+.dca-axis-y {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6rem;
+  flex-shrink: 0;
+}
+
+.dca-axis-y span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.8rem;
+  color: #4a4a4a;
+  white-space: nowrap;
+}
+
+.dca-axis-x {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #4a4a4a;
+  padding: 0.4rem 0 0 0;
+}
+
+/* ---Hover hint below the chart title: finger icon with a pulsing ring */
+.dca-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  line-height: 1.2rem;
+  font-weight: 600;
+  color: var(--font-color-project-id7);
+  padding: 0 0 1rem 0;
+}
+
+.dca-hint-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 50%;
+  background: var(--font-color-project-id7);
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.dca-hint-badge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--font-color-project-id7);
+  animation: dca-pulse 1.8s ease-out infinite;
+}
+
+.dca-hint-icon {
+  font-size: 1.15rem;
+  animation: dca-tap 1.8s ease-in-out infinite;
+}
+
+@keyframes dca-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+@keyframes dca-tap {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-2px);
+  }
+  55% {
+    transform: translateY(1px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dca-hint-badge::after,
+  .dca-hint-icon {
+    animation: none;
+  }
+}

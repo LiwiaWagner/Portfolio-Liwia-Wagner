@@ -7,9 +7,6 @@ export const EXPERTISE = {
   DATAANALYSIS: { value: "dataanalysis", label: "Data Analysis" },
   DATAMODELLING: { value: "datamodelling", label: "Data Modelling" },
   DATAPROCESSING: { value: "dataprocessing", label: "Data Processing" },
-  AIDISCOVERY: { value: "aidiscovery", label: "AI Opportunity Discovery" },
-  PRIORITISATION: { value: "prioritisation", label: "Portfolio Prioritisation" },
-  BUSINESSCASE: { value: "businesscase", label: "Business Case" },
-  AIGOVERNANCE: { value: "aigovernance", label: "AI Governance" },
-  KPIADOPTION: { value: "kpiadoption", label: "KPI & Adoption Design" },
+  AISTRATEGY: { value: "aistrategy", label: "AI Strategy & Adoption" },
+  KPIDESIGN: { value: "kpidesign", label: "KPI Design" },
 };

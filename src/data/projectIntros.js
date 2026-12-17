@@ -144,4 +144,32 @@ export const projectIntros = [
     },
     deliveryDate: { title: "DELIVERY DATE", content: "December 2026" },
   },
+  {
+    id: 7,
+    title: "Debt Collection Agent: AI Prioritisation of Unpaid Invoices",
+    introType: [
+      {
+        title: "THE CONTEXT",
+        paragraph: `The Debt Collection team of an international company works through more than a thousand overdue invoices every month. All of them sat on one Excel list in no particular order. For every invoice, a collector switched between three systems (Salesforce, NetSuite and HighRadius), collected and read all the information, and then wrote the message to the client. On average this took 20 minutes per invoice.`,
+      },
+      {
+        title: "THE PROBLEM",
+        paragraph: `Most of the collectors' time went into collecting information instead of talking to clients. Large invoices from clients who were unlikely to pay waited in the same queue as small invoices from clients who always pay a few days late. There was no agreed definition of what makes an invoice risky, so every collector judged it differently. Time went into the wrong invoices, days sales outstanding (DSO) stayed high, and invoices that could have been recovered were written off.`,
+      },
+      {
+        title: "THE GOAL",
+        paragraph: `Build an AI agent that collects the information from all three systems, scores every overdue invoice for the risk of non-payment, ranks the invoices by the money at risk, and prepares a summary and a draft message for each one. The collector reviews it, keeping sensitive data safe, and sends it. Success is measured by less time per invoice, lower DSO and fewer written-off invoices.`,
+      },
+    ],
+    areasOfExpertise: {
+      title: "AREAS OF EXPERTISE",
+      content:
+        "AI Strategy & Adoption + Risk Scoring Design + AI Agent Design + KPI Design + Data Viz Design",
+    },
+    tools: {
+      title: "TOOLS & PROGRAMMING LANGUAGES",
+      content: "Databricks + Python + React.js + LLM + Salesforce + NetSuite + HighRadius + Recharts",
+    },
+    deliveryDate: { title: "DELIVERY DATE", content: "2026" },
+  },
 ];

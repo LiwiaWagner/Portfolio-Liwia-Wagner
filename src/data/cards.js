@@ -9,6 +9,7 @@ import mobileImgCard4 from "../assets/m_card_picture_p4.png";
 import desktopImgCard5 from "../assets/d_card_picture_p5.png";
 import mobileImgCard5 from "../assets/m_card_picture_p5.png";
 import imgCard6 from "../assets/d_card_finco_acc.png";
+import imgCard7 from "../assets/d_card_debtco.png";
 import { TOOLS } from "./tools";
 import { EXPERTISE } from "./expertise";
 import { LANGUAGES } from "./languages";
@@ -21,7 +22,7 @@ export const cards = [
       id: "#one",
       toColor: "#E7DDE3",
     },
-    order: 6,
+    order: 7,
     title:
       "Enhancing Efficiency: Business Application for Supply Chain Optimization",
     description: `I used Figma to design a digital solution that addressed a client’s data experience challenges, focusing on optimizing their supply chain network. Over an eight-week period, I conducted extensive Data Experience (DX) research, which informed the design and prototyping of a business application aimed at streamlining and enhancing the efficiency of their operations.`,
@@ -67,7 +68,7 @@ export const cards = [
       id: "#two",
       toColor: "#E0DEED",
     },
-    order: 3,
+    order: 4,
     title:
       "Sustainable Business Travel: A Data-Driven Carbon Emission Analysis",
     description: `I developed a database and data model to monitor and analyze carbon emissions from corporate air travel. Using SQL, I prepared, cleaned, and organized the data for analysis. I then designed and developed an interactive Tableau dashboard, empowering companies to visualize emissions data, pinpoint major contributors, and uncover actionable insights.`,
@@ -116,7 +117,7 @@ export const cards = [
       id: "#three",
       toColor: "#EFEEF8",
     },
-    order: 5,
+    order: 6,
     title:
       "Visualizing Iris Species: A Comparative Analysis of Multiple Measures",
     description: `In this private project, I focused on visualizing the Iris Species dataset by utilizing scatterplot matrix and parallel coordinates charts to analyze key metrics. Although these visualizations are not typically used in business reporting, they are widely applied in statistical analysis for their ability to reveal complex patterns and relationships within the data.`,
@@ -166,7 +167,7 @@ export const cards = [
       id: "#four",
       toColor: "#E9EEF0",
     },
-    order: 4,
+    order: 5,
     title: `Cyclistic Case Study: A Capstone Project for Google BI Certification`,
     description: `
     The capstone project, focused on preparing Cyclistic’s customer analysis, serves as the final assignment for the Google Business Intelligence Professional Certification, demonstrating the application of advanced BI skills in a real-world business context. This project not only reinforces technical expertise but also highlights the ability to derive actionable insights from data to support business decisions.`,
@@ -213,7 +214,7 @@ export const cards = [
       id: "#five",
       toColor: "#f3f4f6",
     },
-    order: 2,
+    order: 3,
     title:
       "NIKE Corporate Finance: A Data Application to Track Financial Performance",
     description: `Developed a full-stack data application to visualize and analyze Nike Inc.'s yearly financial performance. Built with Next.js for an interactive and responsive front-end, and PostgreSQL for a robust and scalable back-end. The application delivers a streamlined overview of key financial metrics, empowering users to explore trends and insights with ease.`,
@@ -277,19 +278,13 @@ export const cards = [
     languagesValues: [LANGUAGES.REACT.value, LANGUAGES.PYTHON.value],
     languagesLabels: [LANGUAGES.REACT.label, LANGUAGES.PYTHON.label],
     expertiseValues: [
-      EXPERTISE.AIDISCOVERY.value,
-      EXPERTISE.PRIORITISATION.value,
-      EXPERTISE.BUSINESSCASE.value,
-      EXPERTISE.AIGOVERNANCE.value,
-      EXPERTISE.KPIADOPTION.value,
+      EXPERTISE.AISTRATEGY.value,
+      EXPERTISE.KPIDESIGN.value,
       EXPERTISE.DATAVIZDESIGN.value,
     ],
     expertiseLabels: [
-      EXPERTISE.AIDISCOVERY.label,
-      EXPERTISE.PRIORITISATION.label,
-      EXPERTISE.BUSINESSCASE.label,
-      EXPERTISE.AIGOVERNANCE.label,
-      EXPERTISE.KPIADOPTION.label,
+      EXPERTISE.AISTRATEGY.label,
+      EXPERTISE.KPIDESIGN.label,
       EXPERTISE.DATAVIZDESIGN.label,
     ],
     backgroundColor: "var(--bc-project-id6)",
@@ -305,6 +300,50 @@ export const cards = [
       },
       mobile: {
         src: imgCard6,
+        positionBottom: "-1rem",
+        positionRight: "-1rem",
+      },
+    },
+  },
+  {
+    id: 7,
+    htmlId: "seven",
+    gsap: {
+      id: "#seven",
+      toColor: "#F0EBE3",
+    },
+    order: 2,
+    title: "Debt Collection Agent: AI Prioritisation of Unpaid Invoices",
+    description: `Collectors spent 20 minutes on every unpaid invoice, switching between Salesforce, NetSuite and HighRadius before writing to the client. With the VP of Accounting I defined what makes an invoice risky, and built an AI agent that collects the data from all three systems, scores the risk of non-payment, ranks invoices by the money at risk and drafts each message for the collector to review. Success is measured by time per invoice, DSO and written-off invoices.`,
+    tools:
+      "Databricks + Python + React.js + LLM + Recharts + AI Strategy & Adoption + Risk Scoring Design + AI Agent Design + KPI Design",
+    toolsValues: [TOOLS.RECHARTS.value],
+    toolsLabels: [TOOLS.RECHARTS.label],
+    languagesValues: [LANGUAGES.PYTHON.value, LANGUAGES.REACT.value],
+    languagesLabels: [LANGUAGES.PYTHON.label, LANGUAGES.REACT.label],
+    expertiseValues: [
+      EXPERTISE.AISTRATEGY.value,
+      EXPERTISE.KPIDESIGN.value,
+      EXPERTISE.DATAVIZDESIGN.value,
+    ],
+    expertiseLabels: [
+      EXPERTISE.AISTRATEGY.label,
+      EXPERTISE.KPIDESIGN.label,
+      EXPERTISE.DATAVIZDESIGN.label,
+    ],
+    backgroundColor: "var(--bc-project-id7)",
+    btn: {
+      text: "GO TO PROJECT",
+      color: "var(--btn-project-id7)",
+      aLink: "/project-debt-collection-agent",
+    },
+    images: {
+      desktop: {
+        src: imgCard7,
+        positionBottom: "-1.4rem",
+      },
+      mobile: {
+        src: imgCard7,
         positionBottom: "-1rem",
         positionRight: "-1rem",
       },

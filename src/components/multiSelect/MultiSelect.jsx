@@ -9,6 +9,8 @@ export function MultiSelect(props) {
       options={options}
       isMulti={true}
       onChange={onChange}
+      // Show the full list of options without a scroll bar
+      maxMenuHeight={1000}
       theme={(theme) => ({
         ...theme,
         borderRadius: "0.6rem",
@@ -34,6 +36,11 @@ export function MultiSelect(props) {
           backgroundColor: "transparent",
           backdropFilter: "blur(15px)",
           borderRadius: "0.6rem",
+        }),
+        menuList: (base) => ({
+          ...base,
+          maxHeight: "none",
+          overflowY: "visible",
         }),
         option: (base, state) => ({
           ...base,

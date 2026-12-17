@@ -20,6 +20,8 @@ import "./home.css";
 import { MultiSelect } from "../../components/multiSelect/MultiSelect";
 
 const optionsExpertise = [
+  EXPERTISE.AISTRATEGY,
+  EXPERTISE.KPIDESIGN,
   EXPERTISE.DATAMODELLING,
   EXPERTISE.DATAPROCESSING,
   EXPERTISE.DATAANALYSIS,
@@ -28,11 +30,6 @@ const optionsExpertise = [
   EXPERTISE.PRODUCTDESIGN,
   EXPERTISE.UXUIDESIGN,
   EXPERTISE.DXRESEARCH,
-  EXPERTISE.AIDISCOVERY,
-  EXPERTISE.PRIORITISATION,
-  EXPERTISE.BUSINESSCASE,
-  EXPERTISE.AIGOVERNANCE,
-  EXPERTISE.KPIADOPTION,
 ];
 
 const optionsLanguages = [
@@ -80,12 +77,12 @@ let prevColor = null;
 const Home = () => {
   useScrollToHash();
 
-  const [startColor, setStartColor] = useState("#EAEEE8"); // Initial background color
+  const [startColor, setStartColor] = useState("#F0EBE3"); // Initial background color
   const [expertise, setExpertise] = useState([]);
   const [languages, setLanguages] = useState([]);
   const [tools, setTools] = useState([]);
 
-  const topCards = [getCardById(2), getCardById(6), getCardById(5)];
+  const topCards = [getCardById(6), getCardById(7), getCardById(5)];
   const orderedCards = [...cards]
     .sort((a, b) => a.order - b.order)
     .filter((card) => {
