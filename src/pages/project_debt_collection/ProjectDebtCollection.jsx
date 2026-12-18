@@ -41,11 +41,11 @@ const TIME_SPLIT = [
   { name: "With the agent", collect: 0, analyse: 0, write: 0, review: 4, send: 1 },
 ];
 const TIME_PARTS = [
-  ["collect", "Collect data from 3 systems", "#5a4532"],
-  ["analyse", "Analyse and decide", "#9c7b5b"],
-  ["write", "Write the message", "#cbb79c"],
-  ["review", "Review the agent's summary and draft", "#7d6249"],
-  ["send", "Copy, adjust and send", "#d9cbb6"],
+  ["collect", "Collect data from 3 systems", "#2f4a42"],
+  ["analyse", "Analyse and decide", "#5f8374"],
+  ["write", "Write the message", "#a3b9ae"],
+  ["review", "Review the agent's summary and draft", "#4a6a5d"],
+  ["send", "Copy, adjust and send", "#c7d4cc"],
 ];
 
 const SIGNALS = [

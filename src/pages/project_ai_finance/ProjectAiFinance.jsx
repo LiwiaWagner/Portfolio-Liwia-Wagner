@@ -174,10 +174,10 @@ const PHASES = [
   },
 ];
 const PHASE_TYPES = [
-  ["Prepare", "#d8c9a8"],
-  ["Build & test", "#a7b5a2"],
+  ["Prepare", "#c4cfc6"],
+  ["Build & test", "#a9b8c6"],
   ["Live with users", COLORS.main],
-  ["Run", "#6f8a6a"],
+  ["Run", "#6c8398"],
 ];
 const PHASE_TYPE_OF = ["Prepare", "Prepare", "Build & test", "Live with users", "Live with users", "Run"];
 const PHASE_COLORS = PHASE_TYPE_OF.map((t) => PHASE_TYPES.find(([n]) => n === t)[1]);

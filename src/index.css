@@ -108,8 +108,8 @@
   --bc-project-id3: #cfcbe3;
   --bc-project-id4: #a9bcc2;
   --bc-project-id5: #d1d5db;
-  --bc-project-id6: #c9d2c5;
-  --bc-project-id7: #d8ccbb;
+  --bc-project-id6: #c3cdd7;
+  --bc-project-id7: #c3d0c9;
 
   /* - background lighter colors */
   --bc-light-project-id1: #e7dde3;
@@ -117,8 +117,8 @@
   --bc-light-project-id3: #efeef8;
   --bc-light-project-id4: #e9eef0;
   --bc-light-project-id5: #f3f4f6;
-  --bc-light-project-id6: #eaeee8;
-  --bc-light-project-id7: #f0ebe3;
+  --bc-light-project-id6: #ebeef2;
+  --bc-light-project-id7: #e9eeeb;
 
   /* - buttons colors */
   --btn-project-id1: #4d3b46;
@@ -126,8 +126,8 @@
   --btn-project-id3: #6155bd;
   --btn-project-id4: #285766;
   --btn-project-id5: #434750;
-  --btn-project-id6: #34493a;
-  --btn-project-id7: #5a4532;
+  --btn-project-id6: #34495e;
+  --btn-project-id7: #2f4a42;
 
   /* - font colors */
   --font-color-project-id1: #4d3b46;
@@ -136,10 +136,10 @@
   --font-underline-color-project-id2: #a6a3c0;
   --font-color-project-id4: #256e7b;
   --font-underline-color-project-id4: #9db6bb;
-  --font-color-project-id6: #34493a;
-  --font-underline-color-project-id6: #a7b5a2;
-  --font-color-project-id7: #5a4532;
-  --font-underline-color-project-id7: #c2b29c;
+  --font-color-project-id6: #34495e;
+  --font-underline-color-project-id6: #a9b8c6;
+  --font-color-project-id7: #2f4a42;
+  --font-underline-color-project-id7: #a3b9ae;
 }
 
 body {

@@ -266,7 +266,7 @@ export const cards = [
     htmlId: "six",
     gsap: {
       id: "#six",
-      toColor: "#EAEEE8",
+      toColor: "#EBEEF2",
     },
     order: 1,
     title: "AI Acceleration Plan for Global Finance: From Use Cases to Adoption",
@@ -311,7 +311,7 @@ export const cards = [
     htmlId: "seven",
     gsap: {
       id: "#seven",
-      toColor: "#F0EBE3",
+      toColor: "#E9EEEB",
     },
     order: 2,
     title: "Debt Collection Agent: AI Prioritisation of Unpaid Invoices",

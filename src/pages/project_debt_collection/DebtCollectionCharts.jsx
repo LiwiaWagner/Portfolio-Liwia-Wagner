@@ -17,21 +17,22 @@ import {
   YAxis,
   ZAxis,
 } from "recharts";
+import RevealChart from "../../components/revealChart/RevealChart";
 
 // Colours taken from the page palette (see projectDebtCollection.css).
 export const COLORS = {
-  main: "#5a4532",
-  mid: "#9c7b5b",
-  light: "#cbb79c",
+  main: "#2f4a42",
+  mid: "#5f8374",
+  light: "#a3b9ae",
   grey: "#9a9a9a",
-  grid: "rgba(90, 69, 50, 0.15)",
+  grid: "rgba(47, 74, 66, 0.15)",
 };
 
 // Non-payment risk bands: the darker the colour, the higher the risk.
 export const RISK_BANDS = [
-  { name: "High risk (60+)", min: 60, color: "#5a4532" },
-  { name: "Medium (40–59)", min: 40, color: "#9c7b5b" },
-  { name: "Low (below 40)", min: 0, color: "#cbb79c" },
+  { name: "High risk (60+)", min: 60, color: "#2f4a42" },
+  { name: "Medium (40–59)", min: 40, color: "#5f8374" },
+  { name: "Low (below 40)", min: 0, color: "#a3b9ae" },
 ];
 export const riskBand = (risk) => RISK_BANDS.find((b) => risk >= b.min);
 
@@ -49,14 +50,14 @@ export const actionOf = (risk, amount) => {
 };
 
 export const ACTION_TEXT = {
-  "Call first": "#5a4532",
-  "Firm reminder": "#7d6249",
-  "Personal follow-up": "#8a7a68",
+  "Call first": "#2f4a42",
+  "Firm reminder": "#4a6a5d",
+  "Personal follow-up": "#6f877d",
   "Automated reminder": "#858585",
 };
 
-const QUADRANT_FILL = "#e8e0d4";
-const PAGE_BG = "#f0ebe3";
+const QUADRANT_FILL = "#dce5e0";
+const PAGE_BG = "#e9eeeb";
 
 const axis = { stroke: COLORS.grid, tickLine: false };
 const tick = { fill: "#4a4a4a", fontSize: 11 };
@@ -135,7 +136,8 @@ export function ActionQuadrant({ data, labelTop = 10 }) {
         <span>Risk of non-payment →</span>
       </div>
       <div className="dca-quadrant-plot">
-        <ResponsiveContainer width="100%" height={380}>
+        <RevealChart height={380}>
+<ResponsiveContainer width="100%" height={380}>
           <ScatterChart margin={{ top: 4, right: 4, bottom: 0, left: 0 }}>
             <ReferenceArea x1={x0} x2={LOG_SPLIT} y1={RISK_SPLIT} y2={y1} {...area} label={quadLabel("Firm reminder", "insideTopLeft")} />
             <ReferenceArea x1={LOG_SPLIT} x2={x1} y1={RISK_SPLIT} y2={y1} {...area} label={quadLabel("Call first", "insideTopRight")} />
@@ -164,7 +166,7 @@ export function ActionQuadrant({ data, labelTop = 10 }) {
                 );
               }}
             />
-            <Scatter data={rows} fillOpacity={0.9}>
+            <Scatter animationDuration={900} animationEasing="ease-out" data={rows} fillOpacity={0.9}>
               {rows.map((d) => (
                 <Cell key={d.id} fill={riskBand(d.risk).color} />
               ))}
@@ -180,6 +182,7 @@ export function ActionQuadrant({ data, labelTop = 10 }) {
             </Scatter>
           </ScatterChart>
         </ResponsiveContainer>
+</RevealChart>
         <div className="dca-axis-x">Invoice value →</div>
       </div>
     </div>
@@ -191,13 +194,14 @@ export function WorklistChart({ data }) {
   const width = isNarrow() ? 130 : 200;
   const rows = data.map((d) => ({ ...d, label: `#${d.rank} ${d.client} · ${d.id}` }));
   return (
-    <ResponsiveContainer width="100%" height={rows.length * 34 + 40}>
+    <RevealChart height={rows.length * 34 + 40}>
+<ResponsiveContainer width="100%" height={rows.length * 34 + 40}>
       <BarChart data={rows} layout="vertical" margin={{ top: 0, right: 44, bottom: 0, left: 0 }}>
         <CartesianGrid horizontal={false} stroke={COLORS.grid} />
         <XAxis type="number" domain={[0, 100]} ticks={[0, 25, 50, 75, 100]} tickFormatter={(v) => `€${v}k`} {...axis} tick={tick} />
         <YAxis type="category" dataKey="label" width={width} {...axis} tick={makeLabelTick(width)} />
         <Tooltip
-          cursor={{ fill: "rgba(90, 69, 50, 0.06)" }}
+          cursor={{ fill: "rgba(47, 74, 66, 0.06)" }}
           content={({ active, payload }) => {
             if (!active || !payload?.length) return null;
             const d = payload[0].payload;
@@ -213,20 +217,22 @@ export function WorklistChart({ data }) {
             );
           }}
         />
-        <Bar dataKey="atRisk" barSize={16} label={{ position: "right", fill: "#4a4a4a", fontSize: 11, formatter: (v) => eur(v) }}>
+        <Bar animationDuration={900} animationEasing="ease-out" dataKey="atRisk" barSize={16} label={{ position: "right", fill: "#4a4a4a", fontSize: 11, formatter: (v) => eur(v) }}>
           {rows.map((d) => (
             <Cell key={d.id} fill={riskBand(d.risk).color} />
           ))}
         </Bar>
       </BarChart>
     </ResponsiveContainer>
+</RevealChart>
   );
 }
 
 /* ---Share of the money at risk reached after n invoices */
 export function LiftChart({ data, capacity }) {
   return (
-    <ResponsiveContainer width="100%" height={320}>
+    <RevealChart height={320}>
+<ResponsiveContainer width="100%" height={320}>
       <LineChart data={data} margin={{ top: 10, right: 16, bottom: 10, left: 0 }}>
         <CartesianGrid vertical={false} stroke={COLORS.grid} />
         <XAxis
@@ -261,17 +267,19 @@ export function LiftChart({ data, capacity }) {
             );
           }}
         />
-        <Line type="monotone" dataKey="agent" stroke={COLORS.main} strokeWidth={2.5} dot={false} />
-        <Line type="monotone" dataKey="excel" stroke={COLORS.grey} strokeWidth={2} strokeDasharray="5 4" dot={false} />
+        <Line animationDuration={1400} animationEasing="ease-out" type="monotone" dataKey="agent" stroke={COLORS.main} strokeWidth={2.5} dot={false} />
+        <Line animationDuration={1400} animationEasing="ease-out" type="monotone" dataKey="excel" stroke={COLORS.grey} strokeWidth={2} strokeDasharray="5 4" dot={false} />
       </LineChart>
     </ResponsiveContainer>
+</RevealChart>
   );
 }
 
 /* ---DSO: baseline vs the target in the business case */
 export function DsoChart({ data, goLive }) {
   return (
-    <ResponsiveContainer width="100%" height={300}>
+    <RevealChart height={300}>
+<ResponsiveContainer width="100%" height={300}>
       <LineChart data={data} margin={{ top: 10, right: 16, bottom: 0, left: 0 }}>
         <CartesianGrid vertical={false} stroke={COLORS.grid} />
         <XAxis dataKey="month" {...axis} tick={tick} />
@@ -298,10 +306,11 @@ export function DsoChart({ data, goLive }) {
             );
           }}
         />
-        <Line type="monotone" dataKey="baseline" stroke={COLORS.grey} strokeWidth={2} strokeDasharray="5 4" dot={false} />
-        <Line type="monotone" dataKey="target" stroke={COLORS.main} strokeWidth={2.5} dot={{ r: 3, fill: COLORS.main }} />
+        <Line animationDuration={1400} animationEasing="ease-out" type="monotone" dataKey="baseline" stroke={COLORS.grey} strokeWidth={2} strokeDasharray="5 4" dot={false} />
+        <Line animationDuration={1400} animationEasing="ease-out" type="monotone" dataKey="target" stroke={COLORS.main} strokeWidth={2.5} dot={{ r: 3, fill: COLORS.main }} />
       </LineChart>
     </ResponsiveContainer>
+</RevealChart>
   );
 }
 
@@ -309,13 +318,14 @@ export function DsoChart({ data, goLive }) {
 export function TimeChart({ data, parts }) {
   const width = isNarrow() ? 90 : 110;
   return (
-    <ResponsiveContainer width="100%" height={data.length * 46 + 40}>
+    <RevealChart height={data.length * 46 + 40}>
+<ResponsiveContainer width="100%" height={data.length * 46 + 40}>
       <BarChart data={data} layout="vertical" margin={{ top: 0, right: 44, bottom: 0, left: 0 }}>
         <CartesianGrid horizontal={false} stroke={COLORS.grid} />
         <XAxis type="number" domain={[0, 20]} ticks={[0, 5, 10, 15, 20]} tickFormatter={(v) => `${v} min`} {...axis} tick={tick} />
         <YAxis type="category" dataKey="name" width={width} {...axis} tick={makeLabelTick(width)} />
         <Tooltip
-          cursor={{ fill: "rgba(90, 69, 50, 0.06)" }}
+          cursor={{ fill: "rgba(47, 74, 66, 0.06)" }}
           content={({ active, payload }) => {
             if (!active || !payload?.length) return null;
             const d = payload[0].payload;
@@ -334,7 +344,7 @@ export function TimeChart({ data, parts }) {
           }}
         />
         {parts.map(([key, , color], i) => (
-          <Bar key={key} dataKey={key} stackId="t" fill={color} barSize={22}>
+          <Bar animationDuration={900} animationEasing="ease-out" key={key} dataKey={key} stackId="t" fill={color} barSize={22}>
             {i === parts.length - 1 && (
               <LabelList
                 position="right"
@@ -351,5 +361,6 @@ export function TimeChart({ data, parts }) {
         ))}
       </BarChart>
     </ResponsiveContainer>
+</RevealChart>
   );
 }

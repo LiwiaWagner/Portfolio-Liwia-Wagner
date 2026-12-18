@@ -77,12 +77,12 @@ let prevColor = null;
 const Home = () => {
   useScrollToHash();
 
-  const [startColor, setStartColor] = useState("#F0EBE3"); // Initial background color
+  const [startColor, setStartColor] = useState("#EBEEF2"); // Initial background color
   const [expertise, setExpertise] = useState([]);
   const [languages, setLanguages] = useState([]);
   const [tools, setTools] = useState([]);
 
-  const topCards = [getCardById(6), getCardById(7), getCardById(5)];
+  const topCards = [getCardById(7), getCardById(6), getCardById(5)];
   const orderedCards = [...cards]
     .sort((a, b) => a.order - b.order)
     .filter((card) => {

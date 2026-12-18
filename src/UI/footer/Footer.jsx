@@ -10,7 +10,9 @@ const Footer = () => {
     <div className="footer-container">
       <div className="footer-name">
         <LiaCopyrightSolid />{" "}
-        <strong className="footer-name-text">2027 Liwia Wagner</strong>
+        <strong className="footer-name-text">
+          {new Date().getFullYear()} Liwia Wagner
+        </strong>
       </div>
       <div className="footer-icons">
         <a

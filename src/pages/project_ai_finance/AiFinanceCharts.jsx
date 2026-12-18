@@ -14,43 +14,44 @@ import {
   YAxis,
   ZAxis,
 } from "recharts";
+import RevealChart from "../../components/revealChart/RevealChart";
 
 // Colours taken from the page palette (see projectAiFinance.css).
 export const COLORS = {
-  main: "#34493a",
-  mid: "#6f8a6a",
-  light: "#a7b5a2",
+  main: "#34495e",
+  mid: "#6c8398",
+  light: "#a9b8c6",
   grey: "#9a9a9a",
-  sand: "#d8c9a8",
-  warm: "#b5654a",
-  grid: "rgba(52, 73, 58, 0.15)",
+  sand: "#c4cfc6",
+  warm: "#4d6377",
+  grid: "rgba(52, 73, 94, 0.15)",
 };
 
 // Quadrant groups (quadrant names, summary tiles, roadmap): the page's own greens.
 export const QUADRANT_COLORS = {
-  "Quick wins": "#34493a", // dark green
-  "Strategic bets": "#6f8a6a", // mid green
-  "Nice to have": "#a7b5a2", // light green
+  "Quick wins": "#34495e", // dark green
+  "Strategic bets": "#6c8398", // mid green
+  "Nice to have": "#a9b8c6", // light green
   "Don't pursue": "#9a9a9a", // grey
-  "Data enabler": "#d8c9a8", // sand (roadmap only)
+  "Data enabler": "#c4cfc6", // sand (roadmap only)
 };
 
 // Quadrant background: a slightly deeper shade of the page background.
-const QUADRANT_FILL = "#dfe5d8";
+const QUADRANT_FILL = "#dfe5eb";
 
 // Text colours for the quadrant names: same hues, the light ones a bit darker so they stay readable.
 const QUADRANT_TEXT = {
-  "Quick wins": "#34493a",
-  "Strategic bets": "#6f8a6a",
-  "Nice to have": "#7f907a",
+  "Quick wins": "#34495e",
+  "Strategic bets": "#6c8398",
+  "Nice to have": "#6f7d8a",
   "Don't pursue": "#858585",
 };
 
 // Priority score bands (from the weighted score itself).
 export const SCORE_BANDS = [
-  { name: "Top priority (75+)", min: 75, color: "#34493a" },
-  { name: "Next (62–74)", min: 62, color: "#6f8f72" },
-  { name: "Later (below 62)", min: 0, color: "#a3b8a0" },
+  { name: "Top priority (75+)", min: 75, color: "#34495e" },
+  { name: "Next (62–74)", min: 62, color: "#6c8398" },
+  { name: "Later (below 62)", min: 0, color: "#a9b8c6" },
 ];
 export const scoreBand = (score) => SCORE_BANDS.find((b) => score >= b.min);
 
@@ -93,12 +94,13 @@ export function QuadrantChart({ data }) {
         <span>Business value →</span>
       </div>
       <div className="aif-quadrant-plot">
-        <ResponsiveContainer width="100%" height={380}>
+        <RevealChart height={380}>
+<ResponsiveContainer width="100%" height={380}>
           <ScatterChart margin={{ top: 4, right: 4, bottom: 0, left: 0 }}>
-            <ReferenceArea x1={x0} x2={EFFORT_SPLIT} y1={VALUE_SPLIT} y2={y1} fill={QUADRANT_FILL} fillOpacity={0.9} stroke="#eaeee8" strokeWidth={3} label={quadLabel("Quick wins", "insideBottomLeft")} />
-            <ReferenceArea x1={EFFORT_SPLIT} x2={x1} y1={VALUE_SPLIT} y2={y1} fill={QUADRANT_FILL} fillOpacity={0.9} stroke="#eaeee8" strokeWidth={3} label={quadLabel("Strategic bets", "insideBottomRight")} />
-            <ReferenceArea x1={x0} x2={EFFORT_SPLIT} y1={y0} y2={VALUE_SPLIT} fill={QUADRANT_FILL} fillOpacity={0.9} stroke="#eaeee8" strokeWidth={3} label={quadLabel("Nice to have", "insideBottomLeft")} />
-            <ReferenceArea x1={EFFORT_SPLIT} x2={x1} y1={y0} y2={VALUE_SPLIT} fill={QUADRANT_FILL} fillOpacity={0.9} stroke="#eaeee8" strokeWidth={3} label={quadLabel("Don't pursue", "insideBottomRight")} />
+            <ReferenceArea x1={x0} x2={EFFORT_SPLIT} y1={VALUE_SPLIT} y2={y1} fill={QUADRANT_FILL} fillOpacity={0.9} stroke="#ebeef2" strokeWidth={3} label={quadLabel("Quick wins", "insideBottomLeft")} />
+            <ReferenceArea x1={EFFORT_SPLIT} x2={x1} y1={VALUE_SPLIT} y2={y1} fill={QUADRANT_FILL} fillOpacity={0.9} stroke="#ebeef2" strokeWidth={3} label={quadLabel("Strategic bets", "insideBottomRight")} />
+            <ReferenceArea x1={x0} x2={EFFORT_SPLIT} y1={y0} y2={VALUE_SPLIT} fill={QUADRANT_FILL} fillOpacity={0.9} stroke="#ebeef2" strokeWidth={3} label={quadLabel("Nice to have", "insideBottomLeft")} />
+            <ReferenceArea x1={EFFORT_SPLIT} x2={x1} y1={y0} y2={VALUE_SPLIT} fill={QUADRANT_FILL} fillOpacity={0.9} stroke="#ebeef2" strokeWidth={3} label={quadLabel("Don't pursue", "insideBottomRight")} />
             <XAxis type="number" dataKey="effort" domain={EFFORT_RANGE} stroke="none" tick={false} height={4} />
             <YAxis type="number" dataKey="valuePlot" domain={VALUE_RANGE} stroke="none" tick={false} width={4} />
             <ZAxis range={[150, 150]} />
@@ -123,7 +125,7 @@ export function QuadrantChart({ data }) {
                 );
               }}
             />
-            <Scatter data={data} fillOpacity={0.9}>
+            <Scatter animationDuration={900} animationEasing="ease-out" data={data} fillOpacity={0.9}>
               {data.map((d) => (
                 <Cell key={d.id} fill={scoreBand(d.score).color} />
               ))}
@@ -139,6 +141,7 @@ export function QuadrantChart({ data }) {
             </Scatter>
           </ScatterChart>
         </ResponsiveContainer>
+</RevealChart>
         <div className="aif-axis-x">Effort to deliver →</div>
       </div>
     </div>
@@ -193,13 +196,14 @@ export function RankingChart({ data }) {
   const width = isNarrow() ? 130 : 200;
   const rows = data.map((d) => ({ ...d, label: `#${d.rank} ${d.name}` }));
   return (
-    <ResponsiveContainer width="100%" height={rows.length * 34 + 40}>
+    <RevealChart height={rows.length * 34 + 40}>
+<ResponsiveContainer width="100%" height={rows.length * 34 + 40}>
       <BarChart data={rows} layout="vertical" margin={{ top: 0, right: 34, bottom: 0, left: 0 }}>
         <CartesianGrid horizontal={false} stroke={COLORS.grid} />
         <XAxis type="number" domain={[0, 100]} ticks={[0, 25, 50, 75, 100]} {...axis} tick={tick} />
         <YAxis type="category" dataKey="label" width={width} {...axis} tick={makeLeftTick(width)} />
         <Tooltip
-          cursor={{ fill: "rgba(52, 73, 58, 0.06)" }}
+          cursor={{ fill: "rgba(52, 73, 94, 0.06)" }}
           content={({ active, payload }) =>
             active && payload?.length ? (
               <Box label={payload[0].payload.label}>
@@ -211,13 +215,14 @@ export function RankingChart({ data }) {
             ) : null
           }
         />
-        <Bar dataKey="score" barSize={16} label={{ position: "right", fill: "#4a4a4a", fontSize: 11 }}>
+        <Bar animationDuration={900} animationEasing="ease-out" dataKey="score" barSize={16} label={{ position: "right", fill: "#4a4a4a", fontSize: 11 }}>
           {rows.map((d) => (
             <Cell key={d.id} fill={scoreBand(d.score).color} />
           ))}
         </Bar>
       </BarChart>
     </ResponsiveContainer>
+</RevealChart>
   );
 }
 
@@ -226,13 +231,14 @@ export function TimelineChart({ data, max, ticks, tickFormatter, unitLabel, yAxi
   const labelWidth = isNarrow() ? Math.min(120, yAxisWidth) : yAxisWidth;
   const rows = data.map((d) => ({ ...d, offset: d.start }));
   return (
-    <ResponsiveContainer width="100%" height={rows.length * 34 + 50}>
+    <RevealChart height={rows.length * 34 + 50}>
+<ResponsiveContainer width="100%" height={rows.length * 34 + 50}>
       <BarChart data={rows} layout="vertical" margin={{ top: 0, right: 16, bottom: 0, left: 0 }}>
         <CartesianGrid horizontal={false} stroke={COLORS.grid} />
         <XAxis type="number" domain={[0, max]} ticks={ticks} tickFormatter={tickFormatter} {...axis} tick={tick} />
         <YAxis type="category" dataKey="name" width={labelWidth} {...axis} tick={makeLeftTick(labelWidth)} />
         <Tooltip
-          cursor={{ fill: "rgba(52, 73, 58, 0.06)" }}
+          cursor={{ fill: "rgba(52, 73, 94, 0.06)" }}
           content={({ active, payload }) => {
             if (!active || !payload?.length) return null;
             const d = payload[0].payload;
@@ -247,13 +253,14 @@ export function TimelineChart({ data, max, ticks, tickFormatter, unitLabel, yAxi
             );
           }}
         />
-        <Bar dataKey="offset" stackId="a" fill="transparent" />
-        <Bar dataKey="duration" stackId="a" barSize={16} radius={3}>
+        <Bar animationDuration={900} animationEasing="ease-out" dataKey="offset" stackId="a" fill="transparent" />
+        <Bar animationDuration={900} animationEasing="ease-out" dataKey="duration" stackId="a" barSize={16} radius={3}>
           {rows.map((d) => (
             <Cell key={d.name} fill={d.color} />
           ))}
         </Bar>
       </BarChart>
     </ResponsiveContainer>
+</RevealChart>
   );
 }
