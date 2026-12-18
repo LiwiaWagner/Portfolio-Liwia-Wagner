@@ -269,7 +269,8 @@ export const cards = [
       toColor: "#EBEEF2",
     },
     order: 1,
-    title: "AI Acceleration Plan for Global Finance: From Use Cases to Adoption",
+    title:
+      "AI Acceleration Plan for Global Finance: From Use Cases to Adoption",
     description: `I designed a way for a global Finance function to decide which AI initiatives to accelerate. I turned ten AI requests into comparable use cases, chose the right type of solution for each, and ranked them by value, feasibility, data readiness and risk. The result is a twelve-month roadmap, a detailed execution plan for the top use case, and governance that measures adoption and decides what to scale or stop.`,
     tools:
       "React.js + Recharts + Python + AI Strategy & Adoption + KPI Design + Data Viz Design",
@@ -300,9 +301,9 @@ export const cards = [
       },
       mobile: {
         src: imgCard6,
-        size: "104%",
-        positionLeft: "0.3rem",
-        positionTop: "0.5rem",
+        size: "105%",
+        positionLeft: "1rem",
+        positionTop: "1rem",
       },
     },
   },
@@ -345,9 +346,9 @@ export const cards = [
       },
       mobile: {
         src: imgCard7,
-        size: "109%",
-        positionLeft: "0rem",
-        positionTop: "0.25rem",
+        size: "100%",
+        positionLeft: "1rem",
+        positionTop: "0.7rem",
       },
     },
   },
